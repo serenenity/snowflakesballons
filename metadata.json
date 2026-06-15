@@ -1,0 +1,6 @@
+{
+  "name": "Snowflakes and Balloons Animation",
+  "description": "An interactive, elegant, formal presentation of snowflake and balloon animations with synthesized background audio and precise volume controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
